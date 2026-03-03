@@ -179,6 +179,9 @@ body {
   right: calc((100% - 1460px) / 2);
 }
 /* Fix for fixed bottom nav on small screens */
+.line_text {
+  font-size: 14px !important;
+}
 @media (max-width: 1023px) {
   .fixed-bottom-nav {
     position: relative;
@@ -189,4 +192,11 @@ body {
     max-width: 100%;
   }
   
+}
+
+/* Hide mobile line breaks on desktop */
+@media (min-width: 1024px) {
+  .mobile-break {
+    display: none;
+  }
 }
